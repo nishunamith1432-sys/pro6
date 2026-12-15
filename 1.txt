@@ -1,2 +1,6 @@
 good morning
+
 Good afternoon
+
+goodnight
+
